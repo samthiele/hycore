@@ -1,0 +1,6 @@
+include LICENSE
+include README.md
+include hycore-icon.png
+include hycore-dark_icon.png
+include HycoreStructure.png
+recursive-include hycore *
