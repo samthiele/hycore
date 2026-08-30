@@ -1,4 +1,7 @@
-# Hycore
+<h1>
+  <img src="hycore-icon.png" alt="hycore icon" height="40" align="absmiddle">
+  <span>Hycore</span>
+</h1>
 
 ### About
 
